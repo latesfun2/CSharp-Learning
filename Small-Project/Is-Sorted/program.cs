@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 
 /*
-Этот код сортирует массив по возрастанию и выводи резльтат в виде bool и значения переменной out
+Этот код проверяет отсортировон ли массив по возрастанию и выводи резльтат в виде bool и значения переменной out
 */
 
 namespace CSharp_Learning
