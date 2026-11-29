@@ -2,6 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
+/*
+Этот код сортирует массив по возрастанию и выводи резльтат в виде bool и значения переменной out
+*/
+
 namespace CSharp_Learning
 {
     internal class Program
