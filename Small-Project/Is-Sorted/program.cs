@@ -13,7 +13,7 @@ namespace CSharp_Learning
             int[] c = {};
             int[] d = {5};
             Console.WriteLine(IsSorted(a, out int badIndex) + " " + badIndex);
-            Console.WriteLine(badIndex + " " + IsSorted(b, out badIndex));
+            Console.WriteLine(IsSorted(b, out int badIndex) + " " + badIndex);
             Console.WriteLine(IsSorted(c, out badIndex) + " " + badIndex);
             Console.WriteLine(IsSorted(d, out badIndex) + " " + badIndex);
         }
